@@ -11,6 +11,6 @@ export const validateBody=(schema)=>(req,res,next)=>{
           errors: result.error.flatten().fieldErrors,
         });
     }
-    req.validateUser=result.data
+    req.validateBody=result.data
     next()
 }
